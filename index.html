@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Preview website for Mick&#x27;s at Sweet by Nature, a cafe and cake shop at 131/133 Bamfield Road, Heidelberg West.">
+<title>Mick&#x27;s at Sweet by Nature · Heidelberg West, Melbourne</title>
+<style>
+
+
+
+:root{--bg:#f6f4ef;--ink:#1c1c1c;--muted:#5c5a55;--card:#fff;--line:#e6e1d6;--brand:#1f4d3a;--brand2:#c4a46a;--hero:#16382b;--heroink:#f7f4ec}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1080px,calc(100% - 32px));margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.01em}
+.brand img{height:42px;width:auto;border-radius:6px}
+.nav nav{display:flex;gap:16px;align-items:center;font-size:14px}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 18px;text-decoration:none;font-weight:650;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-light{background:#fff;color:var(--brand)}
+.hero{background:var(--hero);color:var(--heroink);padding:42px 0 48px}
+.hero-grid{display:grid;gap:28px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:12px;opacity:.8;margin:0 0 10px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.05;margin:0 0 14px;letter-spacing:-.03em}
+.lead{font-size:18px;max-width:38rem;margin:0 0 22px;opacity:.92}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero img.photo{width:100%;border-radius:18px;object-fit:cover;max-height:460px}
+.rating{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font-size:14px;margin-bottom:14px}
+section{padding:56px 0}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 24px;max-width:40rem}
+.grid{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.svc img{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.reviews{display:grid;gap:14px}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+blockquote p{margin:0 0 10px;font-size:17px}
+blockquote footer{color:var(--muted);font-size:14px}
+.stars{color:#c5922c;letter-spacing:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:14px}
+.contact{display:grid;gap:16px}
+.contact a{color:var(--brand);font-weight:650}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery img{width:100%;height:180px;object-fit:cover;border-radius:12px}
+footer.site{padding:28px 0 96px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.preview{margin-top:8px;font-size:12px;opacity:.8}
+.dock{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);border-top:1px solid var(--line);z-index:30}
+.dock a{flex:1}
+.split{display:grid;gap:22px;align-items:center}
+@media(min-width:800px){
+  .hero-grid,.split{grid-template-columns:1.1fr .9fr}
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .gallery img{height:220px}
+  .dock{display:none}
+  footer.site{padding-bottom:36px}
+  .contact{grid-template-columns:1fr 1fr}
+}
+@media(max-width:799px){
+  .nav nav a:not(.btn){display:none}
+}
+
+.logo-plate{background:#111;padding:8px 10px;border-radius:8px}
+
+:root{--bg:#f4f4f2;--ink:#161616;--muted:#5b5b57;--card:#fff;--line:#e4e2dc;--brand:#b42318;--hero:#141414;--heroink:#f7f5f2}
+.nav nav a.btn-primary{color:#fff}
+.btn{white-space:nowrap}
+
+:root{--bg:#fbf7f2;--ink:#2a211c;--muted:#6b5d54;--line:#ecdfd2;--brand:#9b3d4f;--hero:#5a2230;--heroink:#fdf6f0}.nav nav a.btn-primary{color:#fff}
+.wordmark{font-weight:800;font-size:20px;letter-spacing:-.01em}
+.heroart{border-radius:18px;min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.menu{width:100%;border-collapse:collapse}
+.menu td{padding:10px 0;border-bottom:1px solid var(--line)}
+.menu td:last-child{text-align:right;font-weight:650;white-space:nowrap}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><span class="wordmark">Mick&#x27;s at Sweet by Nature</span></a>
+  <nav>
+    <a href="#about">About</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>
+    <a class="btn btn-primary" href="tel:0421934670">Call</a>
+  </nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="kicker">131/133 Bamfield Road, Heidelberg West</p>
+    <div class="rating"><span class="stars">★★★★★</span> 4.9 from 48 Google reviews</div>
+    <h1>Cafe, cakes and Italian treats in Heidelberg West</h1>
+    <p class="lead">Mick&#x27;s at Sweet by Nature is an official reseller of Sweet by Nature cakes, with a cosy cafe serving breakfast, brunch and lunch.</p>
+    <div class="actions">
+      <a class="btn btn-light" href="tel:0421934670">Call 0421 934 670</a><a class="btn btn-ghost" href="mailto:hey@micksatsbn.com">Email hey@micksatsbn.com</a>
+    </div>
+  </div>
+  <div class="heroart"><div><div style="font-size:44px;font-weight:800;letter-spacing:-.03em">Mick's</div><div style="letter-spacing:.2em;text-transform:uppercase;font-size:13px;opacity:.85">at Sweet by Nature</div><div style="margin-top:14px;opacity:.85">Cafe · Cakes · Italian treats</div></div></div>
+</div></section>
+<section id="about"><div class="wrap"><h2>About Mick's</h2><p class="sub">Nestled in Heidelberg West, Mick's at Sweet by Nature is your go-to destination for a sweet escape. As an official reseller of Sweet by Nature's delectable cakes, we promise an artisan treat for your taste buds. Experience authentic Italian delicacies in our charming shop and enjoy the cosy atmosphere of our inviting cafe.</p><div class="grid three"><article class="card"><h3>Sweet by Nature cakes</h3><p>An official reseller of Sweet by Nature&#x27;s cakes, with cakes and slices for every occasion.</p></article><article class="card"><h3>Cafe menu</h3><p>Breakfast, brunch and lunch, plus coffee, in a cosy cafe.</p></article><article class="card"><h3>Groups and catering</h3><p>Catering and a private dining room, with outdoor seating available.</p></article></div><div class="chips" style="margin-top:18px"><span class="chip">Breakfast</span><span class="chip">Brunch</span><span class="chip">Lunch</span><span class="chip">Coffee</span><span class="chip">Dessert</span><span class="chip">Cakes and slices</span><span class="chip">Catering</span><span class="chip">Private dining room</span><span class="chip">Outdoor seating</span><span class="chip">Takeaway</span><span class="chip">Kerbside pickup</span><span class="chip">Delivery</span><span class="chip">Vegan options</span><span class="chip">Vegetarian options</span></div></div></section><section id="visit" style="background:#f4ebe2"><div class="wrap split"><div><h2>Opening hours</h2><p class="sub">Hours as listed on the Localsearch profile.</p><table class="hours"><tr><td>Monday to Friday</td><td>7:00 am – 3:00 pm</td></tr><tr><td>Saturday</td><td>8:00 am – 2:00 pm</td></tr></table></div><div><h2>Find us</h2><p>131/133 Bamfield Rd, Heidelberg West VIC 3081</p><p>Ways to pay listed: Visa, Mastercard, EFTPOS, Google Pay and Apple Pay.</p></div></div></section>
+<section id="reviews" style="background:#fff"><div class="wrap">
+  <h2>Google reviews</h2>
+  <p class="sub">4.9 stars from 48 Google reviews. Quotes below are from reviews shown on Google Maps.</p>
+  <div class="reviews">
+    <blockquote><div class="stars">★★★★★</div><p>“Amazing place - super friendly, yummy food and great coffee! Definitely coming back!!”</p><footer>Liana · 4 months ago</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“Such a beautiful little cafe with a lovely cosy atmosphere. I came to pick up a birthday cake and stayed for breakfast”</p><footer>Paulina Mikulic · 2 years ago</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“The food in this shop/cafe is outstanding! The owner, Mick is very friendly and knowledgeable regarding all the products.”</p><footer>MaryJane Rowley · 6 months ago</footer></blockquote>
+  </div>
+</div></section>
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2>Contact</h2>
+    <p class="sub">131/133 Bamfield Rd, Heidelberg West VIC 3081</p>
+    <p><a href="tel:0421934670">0421 934 670</a><br>
+    <a href="tel:0394585396">(03) 9458 5396</a><br>
+    <a href="mailto:hey@micksatsbn.com">hey@micksatsbn.com</a><br>
+    <a href="https://www.instagram.com/micksatsbn/" target="_blank" rel="noopener">Instagram @micksatsbn</a><br>
+    <a href="https://www.facebook.com/micksatsweetbynature/" target="_blank" rel="noopener">Facebook</a></p>
+  </div>
+  <div class="card">
+    <h3>Opening hours</h3><table class="hours"><tr><td>Monday to Friday</td><td>7:00 am – 3:00 pm</td></tr><tr><td>Saturday</td><td>8:00 am – 2:00 pm</td></tr></table>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <div>Mick&#x27;s at Sweet by Nature · 131/133 Bamfield Rd, Heidelberg West VIC 3081</div>
+  <div class="preview">Preview site designed by melbweb</div>
+</div></footer>
+<div class="dock">
+  <a class="btn btn-primary" href="tel:0421934670">Call</a><a class="btn btn-light" href="mailto:hey@micksatsbn.com">Email</a>
+</div>
+</body>
+</html>
